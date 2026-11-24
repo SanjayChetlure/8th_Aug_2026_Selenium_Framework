@@ -1,4 +1,6 @@
 from datetime import datetime
+import configparser
+
 
 
 class CommonFunction:
@@ -14,3 +16,33 @@ class CommonFunction:
         screenshot_path = f".\\Screenshots\\{test_name}_{current_time}.png"
 
         driver.save_screenshot(screenshot_path)
+
+    @staticmethod
+    def getAppCred(key):
+        config = configparser.RawConfigParser()              # create object of RawConfigParser class
+        config.read(".\\ConfigurationFiles\\config.ini")        #
+        value = config.get("App_Credentials", key)
+        return value
+
+
+    @staticmethod
+    def getAppURL():
+        config = configparser.RawConfigParser()
+        config.read(".\\ConfigurationFiles\\config.ini")        #
+        value = config.get("App_Credentials", "URL")
+        return value
+
+    @staticmethod
+    def getAppUN():
+        config = configparser.RawConfigParser()
+        config.read(".\\ConfigurationFiles\\config.ini")  #
+        value = config.get("App_Credentials", "username")
+        return value
+
+    @staticmethod
+    def getAppPWD():
+        config = configparser.RawConfigParser()
+        config.read(".\\ConfigurationFiles\\config.ini")  #
+        value = config.get("App_Credentials", "password")
+        return value
+
