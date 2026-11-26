@@ -46,3 +46,11 @@ def pytest_addoption(parser):
 @pytest.fixture()
 def browser(request):
   return request.config.getoption("--browser")
+
+
+
+@pytest.hookimpl(optionalhook=True)
+def pytest_metadata(metadata):
+   metadata['Project Name'] = 'Swag Labs'
+   metadata['Module Name'] = 'Login'
+   metadata['Tester Name'] = 'Sanjay'
