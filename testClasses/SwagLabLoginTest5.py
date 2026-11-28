@@ -10,6 +10,7 @@ class Test_SwagLabLogin:
 
     logger=CommonFunction.loggen()
 
+
     def test_TC1_loginWithValidData(self,setup,request):
         driver=setup
 

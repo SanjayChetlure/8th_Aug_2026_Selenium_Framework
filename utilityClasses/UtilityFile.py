@@ -1,6 +1,8 @@
 import logging
 from datetime import datetime
 import configparser
+import openpyxl
+
 
 class CommonFunction:
 
@@ -61,3 +63,13 @@ class CommonFunction:
         logger = logging.getLogger()
         logger.setLevel(logging.INFO)
         return logger
+
+    @staticmethod
+    def getDataFromExcel(rowIndex,colIndex):
+        workbook = openpyxl.load_workbook("D:\Python\Workspace\8th_Aug_2026_Selenium_Framework\TestData\SwagLab1.xlsx")
+        sheet = workbook['Sheet1']
+
+        cellValue = sheet.cell(rowIndex, colIndex).value
+        return cellValue
+
+
