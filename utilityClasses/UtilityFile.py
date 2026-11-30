@@ -67,7 +67,7 @@ class CommonFunction:
 
     @staticmethod
     def getDataFromExcel(rowIndex,colIndex):
-        workbook = openpyxl.load_workbook("D:\Python\Workspace\8th_Aug_2026_Selenium_Framework\TestData\SwagLab1.xlsx")
+        workbook = openpyxl.load_workbook(".\TestData\SwagLab1.xlsx")
         sheet = workbook['Sheet1']
 
         cellValue = sheet.cell(rowIndex, colIndex).value
