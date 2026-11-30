@@ -39,7 +39,7 @@ def setup(browser):
 
 #set default browser
 def pytest_addoption(parser):
-   parser.addoption("--browser", action="store", default="edge")
+   parser.addoption("--browser", action="store", default="firefox")
 
 
 #get browser name from cmd line

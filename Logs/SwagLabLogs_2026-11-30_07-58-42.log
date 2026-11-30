@@ -1,0 +1,10 @@
+2026-11-30 07:58:45: INFO: ---Username Entered---
+2026-11-30 07:58:47: INFO: ---Password Entered---
+2026-11-30 07:58:50: INFO: ---clicked on login button---
+2026-11-30 07:58:53: INFO: --Act & Exp Product name match--
+2026-11-30 07:59:00: INFO: ---Username Entered---
+2026-11-30 07:59:02: INFO: ---Password Entered---
+2026-11-30 07:59:05: INFO: ---clicked on login button---
+2026-11-30 07:59:08: INFO: --Act & Exp Product size mismatch--
+2026-11-30 07:59:08: INFO: --Act Result--6
+2026-11-30 07:59:08: INFO: --Exp Result--8

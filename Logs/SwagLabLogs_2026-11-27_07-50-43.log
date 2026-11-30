@@ -1,0 +1,20 @@
+2026-11-27 07:50:47: INFO: ---Username Entered---
+2026-11-27 07:50:49: INFO: ---Password Entered---
+2026-11-27 07:50:52: INFO: ---clicked on login button---
+2026-11-27 07:50:55: INFO: ---Login Test is Passed---
+2026-11-27 07:51:01: INFO: ---Username Entered---
+2026-11-27 07:51:04: INFO: ---Password Entered---
+2026-11-27 07:51:07: INFO: ---Clicked o login button---
+2026-11-27 07:51:10: INFO: ---Login Failed Test is Passed: Act & Exp login failed error message match---
+2026-11-27 07:51:17: INFO: ---Username Entered---
+2026-11-27 07:51:19: INFO: ---Password Entered---
+2026-11-27 07:51:22: INFO: ---Clicked o login button---
+2026-11-27 07:51:25: INFO: ---Login Failed Test is Passed: Act & Exp login failed error message match---
+2026-11-27 07:51:33: INFO: ---Username Entered---
+2026-11-27 07:51:35: INFO: ---Password Entered---
+2026-11-27 07:51:38: INFO: ---Clicked o login button---
+2026-11-27 07:51:41: INFO: ---Login Failed Test is Passed: Act & Exp login failed error message match---
+2026-11-27 07:51:49: INFO: ---Username Entered---
+2026-11-27 07:51:51: INFO: ---Password Entered---
+2026-11-27 07:51:54: INFO: ---Clicked o login button---
+2026-11-27 07:51:57: INFO: ---Login Failed Test is Passed: Act & Exp login failed error message match---

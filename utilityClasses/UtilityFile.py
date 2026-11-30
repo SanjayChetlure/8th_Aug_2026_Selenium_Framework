@@ -18,6 +18,7 @@ class CommonFunction:
 
         driver.save_screenshot(screenshot_path)
 
+    #this method is use to get data from ini file
     @staticmethod
     def getAppCred(key):
         config = configparser.RawConfigParser()              # create object of RawConfigParser class
@@ -28,7 +29,7 @@ class CommonFunction:
 
     @staticmethod
     def getAppURL():
-        config = configparser.RawConfigParser()
+        config = configparser.RawConfigParser()        #objName=moduleName.className()
         config.read(".\\ConfigurationFiles\\config.ini")        #
         value = config.get("App_Credentials", "URL")
         return value
@@ -62,7 +63,7 @@ class CommonFunction:
 
         logger = logging.getLogger()
         logger.setLevel(logging.INFO)
-        return logger
+        return logger          #returns loggers object
 
     @staticmethod
     def getDataFromExcel(rowIndex,colIndex):

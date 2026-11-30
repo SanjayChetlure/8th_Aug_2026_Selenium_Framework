@@ -1,0 +1,8 @@
+2026-11-28 08:02:32: INFO: ---Username Entered---
+2026-11-28 08:02:35: INFO: ---Password Entered---
+2026-11-28 08:02:38: INFO: ---clicked on login button---
+2026-11-28 08:02:41: INFO: ---Login Test is Passed---
+2026-11-28 08:02:46: INFO: ---Username Entered---
+2026-11-28 08:02:48: INFO: ---Password Entered---
+2026-11-28 08:02:51: INFO: ---Clicked o login button---
+2026-11-28 08:02:54: INFO: ---Login Failed Test is Passed: Act & Exp login failed error message match---
