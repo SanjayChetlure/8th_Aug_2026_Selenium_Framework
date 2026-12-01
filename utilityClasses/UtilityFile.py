@@ -1,7 +1,10 @@
 import logging
+import time
 from datetime import datetime
 import configparser
 import openpyxl
+
+from pageClasses.Login import SwagLabLoginPage
 
 
 class CommonFunction:
@@ -73,4 +76,17 @@ class CommonFunction:
         cellValue = sheet.cell(rowIndex, colIndex).value
         return cellValue
 
+    @staticmethod
+    def loginToApp(driver):
+        logger=CommonFunction.loggen()
+        loginObj = SwagLabLoginPage(driver)
+        loginObj.enterUserName(CommonFunction.getAppCred("username"))
+        logger.info("---Username Entered---")
+        time.sleep(2)
+        loginObj.enterPassword(CommonFunction.getAppCred("password"))
+        logger.info("---Password Entered---")
+        time.sleep(3)
+        loginObj.clickOnLoginBtn()
+        logger.info("---clicked on login button---")
+        time.sleep(3)
 
