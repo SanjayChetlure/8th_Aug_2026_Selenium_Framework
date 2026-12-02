@@ -9,6 +9,8 @@ class SwagLabHomePage:
     __allProducts="//div[@class='inventory_item_name ']"
     __backPackProductPrice="(//div[@class='inventory_item_price'])[1]"
     __allProductPrice="//div[@class='inventory_item_price']"
+    __addToCart="(//button[text()='Add to cart'])[1]"
+    __cartLink="//a[@class='shopping_cart_link']"
 
 
     #2: create constructor of class to initialize driver
@@ -44,8 +46,13 @@ class SwagLabHomePage:
             s1=s1[1:]                           #    29.99      remove $ sign from price
             s1=float(s1)                        #    29.99      convert string to float
             totalPrice=totalPrice+s1
-
         return totalPrice
+
+    def clickOnAddToCartButton(self):
+        self.driver.find_element(By.XPATH,self.__addToCart).click()
+
+    def clickOnCartLink(self):
+        self.driver.find_element(By.XPATH,self.__cartLink).click()
 
 
 
