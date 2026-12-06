@@ -127,3 +127,18 @@ class Test_SwagLabProduct:
 
 
 
+
+    def test_TC7_E2E_Floew(self, setup, request):
+        driver = setup
+        CommonFunction.loginToApp(driver)
+
+        homeObj = SwagLabHomePage(driver)
+        time.sleep(2)
+        pn=CommonFunction.getDataFromExcel(8,1)
+        homeObj.clickOnAddToCartByProductName(pn)
+
+
+
+
+
+

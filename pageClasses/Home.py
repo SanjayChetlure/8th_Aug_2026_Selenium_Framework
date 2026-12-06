@@ -1,5 +1,7 @@
 from selenium.webdriver.common.by import By
 
+from utilityClasses.UtilityFile import CommonFunction
+
 
 class SwagLabHomePage:
 
@@ -11,7 +13,6 @@ class SwagLabHomePage:
     __allProductPrice="//div[@class='inventory_item_price']"
     __addToCart="(//button[text()='Add to cart'])[1]"
     __cartLink="//a[@class='shopping_cart_link']"
-
 
     #2: create constructor of class to initialize driver
     def __init__(self, driver):
@@ -53,6 +54,13 @@ class SwagLabHomePage:
 
     def clickOnCartLink(self):
         self.driver.find_element(By.XPATH,self.__cartLink).click()
+
+
+    def clickOnAddToCartByProductName(self, productName):
+        # Generate dynamic XPath using the productName
+        dynamicXPath = f"//div[text()='{productName}']//ancestor::div[@class='inventory_item_description']//button[text()='Add to cart']"
+        # Click on the dynamically located element
+        self.driver.find_element(By.XPATH, dynamicXPath).click()
 
 
 
