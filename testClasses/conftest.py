@@ -14,38 +14,38 @@ from utilityClasses.UtilityFile import CommonFunction
 
 #update setup fixture with parameterization
 @pytest.fixture
-def setup(browser):
-   if browser == "chrome":
+def setup(browserName):
+   if browserName == "chrome":
        driver=webdriver.Chrome()
        driver.maximize_window()
        driver.implicitly_wait(5)
        driver.get(CommonFunction.getAppCred("URL"))
        return driver
-   elif browser=="edge":
+   elif browserName=="edge":
        driver=webdriver.Edge()
        driver.maximize_window()
        driver.implicitly_wait(5)
        driver.get(CommonFunction.getAppCred("URL"))
        return driver
-   elif browser=="firefox":
+   elif browserName=="firefox":
        driver=webdriver.Firefox()
        driver.maximize_window()
        driver.implicitly_wait(5)
        driver.get(CommonFunction.getAppCred("URL"))
        return driver
    else:
-       raise ValueError(f"Unsupported browser: {browser}")
+       raise ValueError(f"Unsupported browser: {browserName}")
 
 
 #set default browser
 def pytest_addoption(parser):
-   parser.addoption("--browser", action="store", default="firefox")
+   parser.addoption("--browserName", action="store", default="firefox")
 
 
 #get browser name from cmd line
 @pytest.fixture()
-def browser(request):
-  return request.config.getoption("--browser")
+def browserName(request):
+  return request.config.getoption("--browserName")
 
 
 
